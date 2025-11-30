@@ -1,0 +1,9 @@
+README.md
+setup.py
+signet/__init__.py
+signet/protocol.py
+signet_ai.egg-info/PKG-INFO
+signet_ai.egg-info/SOURCES.txt
+signet_ai.egg-info/dependency_links.txt
+signet_ai.egg-info/requires.txt
+signet_ai.egg-info/top_level.txt
